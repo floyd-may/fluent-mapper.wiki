@@ -3,7 +3,7 @@
 FluentMapper is an object-to-object mapping library, similar in purpose to both [AutoMapper](https://github.com/AutoMapper/AutoMapper) and [TinyMapper](https://github.com/TinyMapper/TinyMapper). However, FluentMapper is designed to offer two key benefits:
 
 1. FluentMapper is configured via a fluent API (hence the name)
-2. FluentMapper is **opinionated** (see below).
+2. FluentMapper is **opinionated** (see below)
 
 ## Object-to-Object Mapping
 
@@ -15,9 +15,9 @@ target.Prop2 = source.Prop2;
 // ad nauseum
 ```
 
-This gets further complicated by the fact that as the source and target classes change, some bad things can happen in your manual o2o mapping code.
+This gets further complicated by the fact that as the source and target classes change, some bad things can happen in your manual o2o mapping code:
 
-* Your code won't compile anymore because a property has been removed or renamed.
+* Your code doesn't compile anymore because a property has been removed or renamed.
 * Your code doesn't copy data from the source to the target when new properties are added to the source.
 * Your code doesn't inform you when new properties appear on the target and are left uninitialized.
 
