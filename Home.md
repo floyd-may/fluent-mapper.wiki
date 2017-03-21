@@ -107,7 +107,7 @@ target.Weight = source.Weight;
 target.BirthDate = source.BirthDate;
 ```
 
-There's some logic hiding in there that could easily get forgotten. In FluentMapper, the extra logic is front-and-center:
+There's some logic hiding in there that could easily get overlooked. In FluentMapper, the extra logic is front-and-center:
 
 ```csharp
 var mapper = FluentMapper
