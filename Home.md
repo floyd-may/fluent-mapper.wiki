@@ -78,7 +78,7 @@ var mapper = FluentMapper
 Now this mapper can be used in just the same way:
 
 ```csharp
-Target target = mapper.Map(new Source { A = "string value", B = 7654 });
+Target target = mapper.Map(new Source { A = "string value", BProp = 7654 });
 
 Assert.AreEqual(target.A, source.A); // yep, they're equal
 Assert.AreEqual(target.B, source.BProp); // same thing
